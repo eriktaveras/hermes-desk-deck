@@ -1,6 +1,6 @@
 # CrowDeck Advance V1.5 enclosure
 
-Designed for the **Elecrow CrowPanel Advance 7-inch V1.5**. Units are millimeters.
+Designed for the **[Elecrow CrowPanel Advance 7-inch V1.5](https://www.elecrow.com/display/esp-hmi-display/esp32-hmi-display-advance-series.html?idd=5)**. Units are millimeters.
 The engraved **Erik Taveras** name is intentionally included, with the author's permission.
 
 | File | Purpose |

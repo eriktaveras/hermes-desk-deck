@@ -1,7 +1,7 @@
 # Hermes Desk Deck
 
 A local desktop control panel for AI agents, apps and a small homelab, built for
-the **Elecrow CrowPanel Advance 7-inch V1.5 / ESP32-S3**. Created by **Erik Taveras**.
+the **[Elecrow CrowPanel Advance 7-inch V1.5 / ESP32-S3](https://www.elecrow.com/display/esp-hmi-display/esp32-hmi-display-advance-series.html?idd=5)**. Created by **Erik Taveras**.
 
 English interface · 800 × 480 native LVGL firmware · macOS companion · USB transport
 
@@ -86,7 +86,7 @@ are not implemented in this first community release.
 ## Build and connect the panel
 
 Supported target: **CrowPanel Advance 7 V1.5, ESP32-S3, 16 MB flash, octal PSRAM,
-800 × 480 RGB display**. Other CrowPanel revisions and ESP32 display boards need
+800 × 480 RGB display** ([get the board from Elecrow](https://www.elecrow.com/display/esp-hmi-display/esp32-hmi-display-advance-series.html?idd=5)). Other CrowPanel revisions and ESP32 display boards need
 pin/timing changes in `firmware/main/board.c`. Firmware currently uses the original
 180° mounting orientation and calibrated physical pixel proportions.
 
