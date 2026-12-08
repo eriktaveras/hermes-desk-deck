@@ -1,0 +1,66 @@
+{
+  "units": "millimeter",
+  "author": "Erik Taveras",
+  "parts": [
+    {
+      "file": "stl/bezel-erik-taveras.stl",
+      "triangles": 8024,
+      "dimensions_mm": [
+        204.9,
+        132.4,
+        4.4
+      ],
+      "sha256": "4cbeb073720d8b9e60b819649d121d63f2aa00166be69e91ae74947c643e2223"
+    },
+    {
+      "file": "stl/engraving-coupon.stl",
+      "triangles": 5868,
+      "dimensions_mm": [
+        72.0,
+        15.0,
+        4.4
+      ],
+      "sha256": "d03f5340351fd4d1b297f0dd623ea5767243b9ffdda40a1fea42400ff8ecf98a"
+    },
+    {
+      "file": "stl/fit-coupon.stl",
+      "triangles": 564,
+      "dimensions_mm": [
+        31.0,
+        30.0,
+        4.4
+      ],
+      "sha256": "97cee0f324af6ec89a9549f51c3982fada6681720d9ce9e88bf842e3ae4f419c"
+    },
+    {
+      "file": "stl/fit-usb-coupon.stl",
+      "triangles": 36,
+      "dimensions_mm": [
+        17.9,
+        40.0,
+        27.0
+      ],
+      "sha256": "b581eb50aa788c774f6b05d9b8951179e7ada6b4e84fcbc6ab368fd7be971c6d"
+    },
+    {
+      "file": "stl/stand.stl",
+      "triangles": 556,
+      "dimensions_mm": [
+        148.0,
+        134.902,
+        74.658
+      ],
+      "sha256": "d62aa47baef41bb72d5170d13af38724731b0067ed5ea6c9615d0cf4fd3d678a"
+    },
+    {
+      "file": "stl/tray.stl",
+      "triangles": 5108,
+      "dimensions_mm": [
+        204.9,
+        132.4,
+        27.0
+      ],
+      "sha256": "b9ceb597d1a3877e276314147e0ff04fae7700caaa9440d682d5e2c47340e5a5"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="deck-token" content="__DECK_TOKEN__">
+  <title>Hermes Desk Deck</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101214'/%3E%3Cpath d='M8 8h7v7H8zm9 0h7v7h-7zM8 17h7v7H8zm9 0h7v7h-7z' fill='%23efa36c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/deck.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <div class="workspace">
+    <header class="preview-header">
+      <a class="wordmark" href="/">DESK<span>DECK</span><small>0.6.0 / COMMUNITY</small></a>
+      <div class="preview-controls">
+        <button id="density-toggle" class="density-toggle" title="Preview interface scale">More space</button>
+        <div class="mode-switch" role="group" aria-label="Data source"><button id="live-mode" class="active">Live</button><button id="demo-mode">Demo</button></div>
+        <button class="frame-toggle" id="frame-toggle" title="Screen view" aria-label="Screen view"></button>
+      </div>
+    </header>
+    <main class="preview">
+      <div class="device-wrap">
+        <div class="device-shell">
+          <div class="deck" id="deck">
+            <header class="deck-header">
+              <button class="deck-brand" data-nav="home" aria-label="Back to Home"><span class="brand-symbol"></span><b>DESK DECK</b><span class="brand-divider"></span><span>COMMUNITY</span></button>
+              <div class="device-status"><span class="source-pill" id="source-pill">CONNECTING</span><span id="clock">--:--</span><button class="icon-button" id="settings-button" aria-label="Settings"></button></div>
+            </header>
+            <section id="content" class="content" aria-live="off"></section>
+            <nav class="deck-nav" aria-label="Main navigation">
+              <button data-nav="home" class="active"></button><button data-nav="agents"></button><button data-nav="notices"></button><button data-nav="system"></button>
+            </nav>
+            <div class="toast" id="toast" role="status"></div><button class="retry-action" id="retry-action" hidden>Retry</button>
+            <div id="modal-root"></div>
+          </div>
+        </div>
+        <div class="device-foot"><span><i></i> CROWPANEL ADVANCE / 7″</span><span>800 × 480 <b>·</b> TOUCHSCREEN VIEW</span></div>
+      </div>
+    </main>
+    <footer class="preview-footer"><span id="preview-caption">Your desk, within reach.</span><span>Made for touch. Connected to your Mac.</span></footer>
+  </div>
+</body>
+</html>

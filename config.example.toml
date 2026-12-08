@@ -1,0 +1,40 @@
+# Copy to config.local.toml. This file contains examples, never credentials.
+# Restart the companion after editing. Disabled sections perform no discovery.
+[hermes]
+enabled = false
+ssh_alias = "hermes-host"           # An entry in YOUR ~/.ssh/config
+backend_dir = "/srv/hermes-web/backend" # Absolute path on the remote Linux host
+python = ".venv/bin/python"
+web_url = "http://127.0.0.1:8152"    # Must be reachable FROM the remote host
+# For browser fallback use a URL reachable from both the Mac and remote host,
+# or an SSH tunnel exposing the same loopback address on the Mac.
+dashboard_url = "http://127.0.0.1:9119"
+label = "Hermes host"
+
+[homelab]
+enabled = false
+[homelab.hosts.homelab]
+label = "Homelab"
+ssh = "lab-host"
+role = "Apps & automation"
+dashboard = "https://lab.example.com"
+[homelab.hosts.hermes-host]
+label = "AI host"
+ssh = "hermes-host"
+role = "Agents & builds"
+[homelab.hosts.nas]
+label = "Storage"
+ssh = "storage-host"
+role = "Storage & backups"
+
+[local_activity]
+enabled = false # Reads local Codex lifecycle metadata, titles and usage; see PRIVACY.md
+[herdr]
+enabled = false # Requires hc and herdr-app installed separately
+[shortcuts]
+enabled = false # Lists macOS Shortcuts; running one requires review and confirmation
+[desktop]
+enabled = false # Allows explicit app/folder/workspace open requests on macOS
+[device]
+enabled = false
+mac = "" # Read YOUR device MAC; never use somebody else's pairing

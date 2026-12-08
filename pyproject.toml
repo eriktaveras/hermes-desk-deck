@@ -1,0 +1,17 @@
+[project]
+name = "hermes-desk-deck"
+version = "0.6.0"
+description = "Community desktop deck for CrowPanel Advance 7"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.34,<1",
+    "psutil>=6,<8",
+    "pyusb>=1.3.1",
+    "libusb-package>=1.0.30.1",
+    "pyserial>=3.5",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.28,<1"]
+hardware = ["esptool>=4.12,<5"]

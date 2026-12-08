@@ -1,0 +1,27 @@
+# Private settings, credentials and runtime data
+config.local.toml
+.env
+.env.*
+!.env.example
+runtime/
+backups/
+evidence/
+*.sqlite*
+*.db
+*.jsonl
+*.log
+*.pem
+*.key
+*.HEIC
+*.heic
+*.zip
+# Reproducible local dependencies and firmware builds
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+.DS_Store
